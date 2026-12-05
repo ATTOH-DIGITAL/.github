@@ -1,0 +1,23 @@
+{
+  "app": ".github",
+  "display_name": ".github",
+  "generated_at": "2026-12-05T22:14:30.250Z",
+  "generator": "split-apps-to-repos.mjs --inventory",
+  "own_source": [
+    {
+      "origin_repo": "ATTOH-DIGITAL/.github",
+      "origin_path": "profile",
+      "origin_sha": "da26c5a0bb89b1bcad3c3cc21e14bec6693f26cd",
+      "files_copied": 1
+    }
+  ],
+  "parts": [],
+  "consumed_by": [],
+  "standalone": {
+    "standalone": false,
+    "entry_point": null,
+    "deploy_config": null,
+    "entry_points": [],
+    "deploy_configs": []
+  }
+}
