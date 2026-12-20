@@ -1,17 +1,24 @@
 # .github
 
 Engine: Platform spine (internal tooling) (ATTOH) · Skins: none yet
+Station: 5 RUN · Platform: Platform spine (internal tooling) · OS: none
+State: BUILT not deployed (no live URL for this repo; nothing probed)
+Runs on: none (no deploy target found in repo) · DB: lwdyavegznmiyxbetfkn (never ofcjggvruhwhaqthdwxa)
+Owner: ATTOH 100%
 
-<!-- STATUS-BLOCK --> **Status** (2026-12-13, reconciled to PLAN/REPO-CONSOLIDATION.tsv row 69 and live probes; live list ATTOH-DIGITAL/brg-operations#5138)
-- What it is: Organisation profile folder (one file).
-- Serves: Platform spine (internal tooling); plan home: INTERNAL TOOL: org profile README for GitHub. Owner: Craig (ATTOH); the code is ATTOH's.
-- Own site on this OS: none yet in PLAN/businesses/INDEX.md; internal tooling serves the estate, not a customer site.
-- Live host of this repo: none; the plan row records no host (None).
-- State: GOING LIVE. Next step: none recorded in the plan row.
-- Agents and lanes (plan row): HANNIBAL (OS assembly) + codex lane (deploy).
-- DB: lwdyavegznmiyxbetfkn only; never the paused project ofcjggvruhwhaqthdwxa (CLAUDE.md doctrine, 13 Dec 2026).
-- Hosting: provider-neutral (Azure Container Apps, Google Cloud Run or Cloudflare, chosen per platform, client and cell); schedules on Workers cron, Supabase pg_cron/edge or JEV; GitHub Actions is off, so checks run locally; n8n is legacy; Railway and Netlify are retired.
+What it does: Organisation profile folder (one file).
+Why it exists: first commit a63f683 on 2026-07-09: "Pharoah Technology org profile — storefront + tools" (WHY-EACH-SYSTEM-20261213)
+Don't rebuild: this repo's own code (top folders: `profile/`); check builder_blocks and Related before building anything like it
+Related: none recorded in REPO-REGISTER or ONE-HOME-MAP
 
 Organisation profile folder (one file).
 
-Plan row: PLAN/REPO-CONSOLIDATION.tsv row 69. See the Status block above for the host, state and next step.
+Plan row: PLAN/REPO-CONSOLIDATION.tsv row 69. See the header above for the host, state and next step.
+
+
+## Status and next step
+
+- Next step: none recorded in the plan row.
+- Agents and lanes: HANNIBAL (OS assembly) + codex lane (deploy).
+- Own site on this OS: none yet in PLAN/businesses/INDEX.md; internal tooling serves the estate, not a customer site.
+- Earlier plan host (probed 2026-12-13: not serving the app): none; the plan row records no host (None).
